@@ -1,52 +1,5 @@
 [
   {
-    "id": "elvia-12166",
-    "company": "Elvia",
-    "type": "planned",
-    "customers": 10,
-    "lat": 60.514147211149634,
-    "lng": 11.17459623914778,
-    "start": "5.12.2026, 19:05:50",
-    "end": "5.12.2026, 22:41:50",
-    "areaName": "Eidsvoll / Feiring / E0724",
-    "sourceUrl": "https://www.elvia.no/strombruddskart/",
-    "raw": {
-      "OBJECTID": 12166,
-      "antallkunder": 10,
-      "avbruddstype": "Unplanned",
-      "kommune": "Eidsvoll",
-      "nettstasjon": "E0724",
-      "poststed": "Feiring",
-      "strombruddoppdaget": 1796497550000,
-      "utkoblingslutt": 1796510510000,
-      "utkoblingstart": 1796497550000
-    }
-  },
-  {
-    "id": "linja-outage-3586798",
-    "company": "Linja",
-    "type": "outage",
-    "customers": 993,
-    "lat": 62.4408046898192,
-    "lng": 6.201658072498898,
-    "start": "5.12.2026, 20:52:00",
-    "end": null,
-    "areaName": "SULA / Linja Nord",
-    "sourceUrl": "https://www.linja.no/straumbrot",
-    "raw": {
-      "EVENTID": 3586798,
-      "CUSTOMER_WEB_TEXT": "2152 Det har oppstått en feil i det elektriske nettet som har ført til avbrudd i strømforsyningen. Montører er på vei for feilsøking.",
-      "STATE_TXT": "Pågående",
-      "STARTTIME": 1796503920000,
-      "TYPE_TXT": "Driftsforstyrrelse",
-      "FLAG": 144,
-      "MUNICIPAL_TXT": "SULA",
-      "PURCHAREA_TXT": "Linja Nord",
-      "NUM_NS": 23,
-      "NUM_AB": 993
-    }
-  },
-  {
     "id": "linja-planned-3562209",
     "company": "Linja",
     "type": "planned",
