@@ -1,21 +1,25 @@
 [
   {
-    "id": "fagne-4823932",
-    "company": "Fagne",
-    "type": "outage",
-    "customers": 24,
-    "lat": 59.387239173878044,
-    "lng": 5.399402155458425,
-    "start": "12.6.2026, 15:57:00",
-    "end": "12.6.2026, 19:00:00",
-    "areaName": "TYSVÆR",
-    "sourceUrl": "https://fagne.no/stromstans-og-feil/stromstans/",
+    "id": "elvia-7095",
+    "company": "Elvia",
+    "type": "planned",
+    "customers": 17,
+    "lat": 59.96396030698971,
+    "lng": 10.746755746868471,
+    "start": "6.12.2026, 22:19:25",
+    "end": "7.12.2026, 01:55:25",
+    "areaName": "Oslo / Oslo / 2100",
+    "sourceUrl": "https://www.elvia.no/strombruddskart/",
     "raw": {
-      "description": "",
-      "state": "Pågående",
-      "municipal": "TYSVÆR",
-      "typeTxt": "Driftsforstyrrelse",
-      "issueStateChangeEmail": ""
+      "OBJECTID": 7095,
+      "antallkunder": 17,
+      "avbruddstype": "Unplanned",
+      "kommune": "Oslo",
+      "nettstasjon": "2100",
+      "poststed": "Oslo",
+      "strombruddoppdaget": 1796595565000,
+      "utkoblingslutt": 1796608525000,
+      "utkoblingstart": 1796595565000
     }
   },
   {
@@ -592,23 +596,6 @@
       "MUNICIPAL_TXT": "GLOPPEN",
       "NUM_NS": 0,
       "NUM_AB": 0
-    }
-  },
-  {
-    "id": "lnett-outage-3",
-    "company": "Lnett",
-    "type": "outage",
-    "customers": 12,
-    "lat": 58.97368273862777,
-    "lng": 5.713256312592583,
-    "start": "6.12.2026, 17:45:00",
-    "end": null,
-    "areaName": "Driftsforstyrrelse",
-    "sourceUrl": "https://www.lysenett.no/map/fullscreen-map.html",
-    "raw": {
-      "name": "Berørte kunder: 12",
-      "description": "Driftsforstyrrelse\nStartet: 2026-12-06 17:45\nMontør på vei.",
-      "styleUrl": "#red"
     }
   },
   {
