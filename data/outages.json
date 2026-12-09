@@ -1,48 +1,25 @@
 [
   {
-    "id": "elvia-8107",
+    "id": "elvia-6865",
     "company": "Elvia",
     "type": "planned",
-    "customers": 16,
-    "lat": 59.935758674582324,
-    "lng": 10.666612142719702,
-    "start": "8.12.2026, 19:41:46",
-    "end": "8.12.2026, 23:17:46",
-    "areaName": "Oslo / Oslo / 3589",
+    "customers": 113,
+    "lat": 59.92991856916604,
+    "lng": 10.768968111390796,
+    "start": "9.12.2026, 05:00:00",
+    "end": "9.12.2026, 13:00:00",
+    "areaName": "Oslo / Oslo / 1765",
     "sourceUrl": "https://www.elvia.no/strombruddskart/",
     "raw": {
-      "OBJECTID": 8107,
-      "antallkunder": 16,
-      "avbruddstype": "Unplanned",
+      "OBJECTID": 6865,
+      "antallkunder": 113,
+      "avbruddstype": "Planned",
       "kommune": "Oslo",
-      "nettstasjon": "3589",
+      "nettstasjon": "1765",
       "poststed": "Oslo",
-      "strombruddoppdaget": 1796758906000,
-      "utkoblingslutt": 1796771866000,
-      "utkoblingstart": 1796758906000
-    }
-  },
-  {
-    "id": "elvia-24529",
-    "company": "Elvia",
-    "type": "planned",
-    "customers": 7,
-    "lat": 59.10974451980068,
-    "lng": 11.439557816956794,
-    "start": "8.12.2026, 19:30:13",
-    "end": "8.12.2026, 23:06:13",
-    "areaName": "Halden / Tistedal / Q0313",
-    "sourceUrl": "https://www.elvia.no/strombruddskart/",
-    "raw": {
-      "OBJECTID": 24529,
-      "antallkunder": 7,
-      "avbruddstype": "Unplanned",
-      "kommune": "Halden",
-      "nettstasjon": "Q0313",
-      "poststed": "Tistedal",
-      "strombruddoppdaget": 1796758213000,
-      "utkoblingslutt": 1796771173000,
-      "utkoblingstart": 1796758213000
+      "strombruddoppdaget": null,
+      "utkoblingslutt": 1796821200000,
+      "utkoblingstart": 1796792400000
     }
   },
   {
@@ -449,54 +426,6 @@
       "FLAG": 129,
       "PURCHAREA_TXT": "Linja Nord",
       "MUNICIPAL_TXT": "STRANDA",
-      "NUM_NS": 0,
-      "NUM_AB": 0
-    }
-  },
-  {
-    "id": "linja-planned-3562209",
-    "company": "Linja",
-    "type": "planned",
-    "customers": 0,
-    "lat": 61.736549000369756,
-    "lng": 5.916574143997375,
-    "start": "8.12.2026, 22:00:00",
-    "end": null,
-    "areaName": "GLOPPEN / Linja Sør",
-    "sourceUrl": "https://www.linja.no/straumbrot",
-    "raw": {
-      "EVENTID": 3562209,
-      "CUSTOMER_WEB_TEXT": "På grunn av arbeid i strømnettet blir det strømstans for kunder i område Straumsholmen fra tirsdag 8. desember kl. 23:00 til onsdag 9. desember kl. 02:30",
-      "STATE_TXT": "Godkjent",
-      "STARTTIME": 1796767200000,
-      "TYPE_TXT": "Utkobling",
-      "FLAG": 400,
-      "PURCHAREA_TXT": "Linja Sør",
-      "MUNICIPAL_TXT": "GLOPPEN",
-      "NUM_NS": 0,
-      "NUM_AB": 0
-    }
-  },
-  {
-    "id": "linja-planned-3562269",
-    "company": "Linja",
-    "type": "planned",
-    "customers": 0,
-    "lat": 61.73887382188317,
-    "lng": 5.916260088682311,
-    "start": "9.12.2026, 01:00:00",
-    "end": null,
-    "areaName": "GLOPPEN / Linja Sør",
-    "sourceUrl": "https://www.linja.no/straumbrot",
-    "raw": {
-      "EVENTID": 3562269,
-      "CUSTOMER_WEB_TEXT": "På grunn av arbeid i strømnettet blir det strømstans for kunder i område Straume/Straumsholmen nord onsdag 9. desember fra kl. 02:00 til 06:00",
-      "STATE_TXT": "Godkjent",
-      "STARTTIME": 1796778000000,
-      "TYPE_TXT": "Utkobling",
-      "FLAG": 384,
-      "PURCHAREA_TXT": "Linja Sør",
-      "MUNICIPAL_TXT": "GLOPPEN",
       "NUM_NS": 0,
       "NUM_AB": 0
     }
