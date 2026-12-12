@@ -1,25 +1,25 @@
 [
   {
-    "id": "elvia-22947",
+    "id": "elvia-6048",
     "company": "Elvia",
     "type": "planned",
-    "customers": 9,
-    "lat": 60.25046394611487,
-    "lng": 11.043360436022505,
-    "start": "11.12.2026, 08:13:39",
-    "end": "11.12.2026, 11:49:39",
-    "areaName": "Nannestad / Maura / M0003",
+    "customers": 4,
+    "lat": 59.98795393968839,
+    "lng": 10.6921386028036,
+    "start": "12.12.2026, 08:08:12",
+    "end": "12.12.2026, 11:44:12",
+    "areaName": "Oslo / Oslo / 0554",
     "sourceUrl": "https://www.elvia.no/strombruddskart/",
     "raw": {
-      "OBJECTID": 22947,
-      "antallkunder": 9,
+      "OBJECTID": 6048,
+      "antallkunder": 4,
       "avbruddstype": "Unplanned",
-      "kommune": "Nannestad",
-      "nettstasjon": "M0003",
-      "poststed": "Maura",
-      "strombruddoppdaget": 1796976819000,
-      "utkoblingslutt": 1796989779000,
-      "utkoblingstart": 1796976819000
+      "kommune": "Oslo",
+      "nettstasjon": "0554",
+      "poststed": "Oslo",
+      "strombruddoppdaget": 1797062892000,
+      "utkoblingslutt": 1797075852000,
+      "utkoblingstart": 1797062892000
     }
   },
   {
@@ -46,6 +46,29 @@
     }
   },
   {
+    "id": "elvia-40449",
+    "company": "Elvia",
+    "type": "planned",
+    "customers": 68,
+    "lat": 60.811049642395915,
+    "lng": 11.086269148638438,
+    "start": "12.12.2026, 07:18:23",
+    "end": "12.12.2026, 10:54:23",
+    "areaName": "Hamar / Hamar / ENS11886",
+    "sourceUrl": "https://www.elvia.no/strombruddskart/",
+    "raw": {
+      "OBJECTID": 40449,
+      "antallkunder": 68,
+      "avbruddstype": "Unplanned",
+      "kommune": "Hamar",
+      "nettstasjon": "ENS11886",
+      "poststed": "Hamar",
+      "strombruddoppdaget": 1797059903000,
+      "utkoblingslutt": 1797072863000,
+      "utkoblingstart": 1797059903000
+    }
+  },
+  {
     "id": "fagne-4835668",
     "company": "Fagne",
     "type": "outage",
@@ -62,30 +85,6 @@
       "municipal": "SULDAL",
       "typeTxt": "Driftsforstyrrelse",
       "issueStateChangeEmail": ""
-    }
-  },
-  {
-    "id": "linja-outage-3604522",
-    "company": "Linja",
-    "type": "outage",
-    "customers": 1,
-    "lat": 61.82499739725203,
-    "lng": 6.97358665039904,
-    "start": "11.12.2026, 11:15:00",
-    "end": null,
-    "areaName": "STRYN / Linja Midt",
-    "sourceUrl": "https://www.linja.no/straumbrot",
-    "raw": {
-      "EVENTID": 3604522,
-      "CUSTOMER_WEB_TEXT": "Straumutkobling i dag fredag 11.desember frå Breng til Bødalen frå kl. 15 til kl. 17 pga feilretting ",
-      "STATE_TXT": "Pågående",
-      "STARTTIME": 1796987700000,
-      "TYPE_TXT": "Utkobling",
-      "FLAG": 129,
-      "MUNICIPAL_TXT": "STRYN",
-      "PURCHAREA_TXT": "Linja Midt",
-      "NUM_NS": 1,
-      "NUM_AB": 1
     }
   },
   {
@@ -470,23 +469,6 @@
       "MUNICIPAL_TXT": "STRANDA",
       "NUM_NS": 0,
       "NUM_AB": 0
-    }
-  },
-  {
-    "id": "lnett-planned-11",
-    "company": "Lnett",
-    "type": "planned",
-    "customers": 1,
-    "lat": 58.995704929411616,
-    "lng": 5.716451527788733,
-    "start": "11.12.2026, 16:59:00",
-    "end": null,
-    "areaName": "Planlagt vedlikehold",
-    "sourceUrl": "https://www.lysenett.no/map/fullscreen-map.html",
-    "raw": {
-      "name": "Berørte kunder: 1",
-      "description": "Planlagt strømstans\nStartet: 2026-12-11 16:59\nReperasjon etter Strømbrudd tidligere på dagen",
-      "styleUrl": "#yellow"
     }
   }
 ]
