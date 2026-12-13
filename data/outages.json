@@ -1,25 +1,25 @@
 [
   {
-    "id": "elvia-6048",
+    "id": "elvia-29349",
     "company": "Elvia",
     "type": "planned",
-    "customers": 4,
-    "lat": 59.98795393968839,
-    "lng": 10.6921386028036,
-    "start": "12.12.2026, 08:08:12",
-    "end": "12.12.2026, 11:44:12",
-    "areaName": "Oslo / Oslo / 0554",
+    "customers": 15,
+    "lat": 59.577308045915466,
+    "lng": 11.191023293723083,
+    "start": "12.12.2026, 22:44:53",
+    "end": "13.12.2026, 02:20:53",
+    "areaName": "Indre Østfold / Askim / Z1160",
     "sourceUrl": "https://www.elvia.no/strombruddskart/",
     "raw": {
-      "OBJECTID": 6048,
-      "antallkunder": 4,
+      "OBJECTID": 29349,
+      "antallkunder": 15,
       "avbruddstype": "Unplanned",
-      "kommune": "Oslo",
-      "nettstasjon": "0554",
-      "poststed": "Oslo",
-      "strombruddoppdaget": 1797062892000,
-      "utkoblingslutt": 1797075852000,
-      "utkoblingstart": 1797062892000
+      "kommune": "Indre Østfold",
+      "nettstasjon": "Z1160",
+      "poststed": "Askim",
+      "strombruddoppdaget": 1797115493000,
+      "utkoblingslutt": 1797128453000,
+      "utkoblingstart": 1797115493000
     }
   },
   {
@@ -43,29 +43,6 @@
       "strombruddoppdaget": 1796992761592,
       "utkoblingslutt": 1797006261000,
       "utkoblingstart": 1796992761592
-    }
-  },
-  {
-    "id": "elvia-40449",
-    "company": "Elvia",
-    "type": "planned",
-    "customers": 68,
-    "lat": 60.811049642395915,
-    "lng": 11.086269148638438,
-    "start": "12.12.2026, 07:18:23",
-    "end": "12.12.2026, 10:54:23",
-    "areaName": "Hamar / Hamar / ENS11886",
-    "sourceUrl": "https://www.elvia.no/strombruddskart/",
-    "raw": {
-      "OBJECTID": 40449,
-      "antallkunder": 68,
-      "avbruddstype": "Unplanned",
-      "kommune": "Hamar",
-      "nettstasjon": "ENS11886",
-      "poststed": "Hamar",
-      "strombruddoppdaget": 1797059903000,
-      "utkoblingslutt": 1797072863000,
-      "utkoblingstart": 1797059903000
     }
   },
   {
