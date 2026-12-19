@@ -1,25 +1,25 @@
 [
   {
-    "id": "elvia-25142",
+    "id": "elvia-28283",
     "company": "Elvia",
     "type": "planned",
-    "customers": 6,
-    "lat": 59.95804028898201,
-    "lng": 11.043972974917981,
-    "start": "19.12.2026, 19:14:02",
-    "end": "19.12.2026, 22:50:02",
-    "areaName": "Lillestrøm / Lillestrøm / S0027",
+    "customers": 15,
+    "lat": 59.261814880777166,
+    "lng": 10.752951591137965,
+    "start": "19.12.2026, 23:01:47",
+    "end": "20.12.2026, 02:37:47",
+    "areaName": "Fredrikstad / Engelsviken / X2207",
     "sourceUrl": "https://www.elvia.no/strombruddskart/",
     "raw": {
-      "OBJECTID": 25142,
-      "antallkunder": 6,
+      "OBJECTID": 28283,
+      "antallkunder": 15,
       "avbruddstype": "Unplanned",
-      "kommune": "Lillestrøm",
-      "nettstasjon": "S0027",
-      "poststed": "Lillestrøm",
-      "strombruddoppdaget": 1797707642000,
-      "utkoblingslutt": 1797720602000,
-      "utkoblingstart": 1797707642000
+      "kommune": "Fredrikstad",
+      "nettstasjon": "X2207",
+      "poststed": "Engelsviken",
+      "strombruddoppdaget": 1797721307000,
+      "utkoblingslutt": 1797734267000,
+      "utkoblingstart": 1797721307000
     }
   },
   {
@@ -39,30 +39,6 @@
       "municipal": "ETNE",
       "typeTxt": "Driftsforstyrrelse",
       "issueStateChangeEmail": ""
-    }
-  },
-  {
-    "id": "linja-outage-3613909",
-    "company": "Linja",
-    "type": "outage",
-    "customers": 1,
-    "lat": 61.591934239137345,
-    "lng": 5.000612243451228,
-    "start": "19.12.2026, 07:00:00",
-    "end": null,
-    "areaName": "KINN / Linja Sør",
-    "sourceUrl": "https://www.linja.no/straumbrot",
-    "raw": {
-      "EVENTID": 3613909,
-      "CUSTOMER_WEB_TEXT": "På grunn av arbeid i strømnettet blir det strømstans for kunder i område Auklandsvegen, Industrivegen, Kinnvegen, Sjølvbyggarvegen og Svanheimvegen lørdag 19.desember fra kl. 08:00 til 08:30 og igjen kl. 19:00 til ca. 19:30. ",
-      "STATE_TXT": "Pågående",
-      "STARTTIME": 1797663600000,
-      "TYPE_TXT": "Utkobling",
-      "FLAG": 400,
-      "MUNICIPAL_TXT": "KINN",
-      "PURCHAREA_TXT": "Linja Sør",
-      "NUM_NS": 0,
-      "NUM_AB": 1
     }
   },
   {
