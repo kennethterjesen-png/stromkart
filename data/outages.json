@@ -161,29 +161,5 @@
       "NUM_NS": 0,
       "NUM_AB": 0
     }
-  },
-  {
-    "id": "linja-planned-3613909",
-    "company": "Linja",
-    "type": "planned",
-    "customers": 0,
-    "lat": 61.591934239137345,
-    "lng": 5.000612243451228,
-    "start": "19.12.2026, 07:00:00",
-    "end": null,
-    "areaName": "KINN / Linja Sør",
-    "sourceUrl": "https://www.linja.no/straumbrot",
-    "raw": {
-      "EVENTID": 3613909,
-      "CUSTOMER_WEB_TEXT": "På grunn av arbeid i strømnettet blir det strømstans for kunder i område Auklandsvegen, Industrivegen, Kinnvegen, Sjølvbyggarvegen og Svanheimvegen lørdag 19.desember fra kl. 08:00 til 08:30 og igjen kl. 19:00 til ca. 19:30. ",
-      "STATE_TXT": "Godkjent",
-      "STARTTIME": 1797663600000,
-      "TYPE_TXT": "Utkobling",
-      "FLAG": 400,
-      "PURCHAREA_TXT": "Linja Sør",
-      "MUNICIPAL_TXT": "KINN",
-      "NUM_NS": 0,
-      "NUM_AB": 0
-    }
   }
 ]
