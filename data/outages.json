@@ -1,28 +1,5 @@
 [
   {
-    "id": "elvia-28283",
-    "company": "Elvia",
-    "type": "planned",
-    "customers": 15,
-    "lat": 59.261814880777166,
-    "lng": 10.752951591137965,
-    "start": "19.12.2026, 23:01:47",
-    "end": "20.12.2026, 02:37:47",
-    "areaName": "Fredrikstad / Engelsviken / X2207",
-    "sourceUrl": "https://www.elvia.no/strombruddskart/",
-    "raw": {
-      "OBJECTID": 28283,
-      "antallkunder": 15,
-      "avbruddstype": "Unplanned",
-      "kommune": "Fredrikstad",
-      "nettstasjon": "X2207",
-      "poststed": "Engelsviken",
-      "strombruddoppdaget": 1797721307000,
-      "utkoblingslutt": 1797734267000,
-      "utkoblingstart": 1797721307000
-    }
-  },
-  {
     "id": "fagne-4849900",
     "company": "Fagne",
     "type": "outage",
