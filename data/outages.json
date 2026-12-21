@@ -1,28 +1,5 @@
 [
   {
-    "id": "elvia-32818",
-    "company": "Elvia",
-    "type": "planned",
-    "customers": 47,
-    "lat": 61.30398896284163,
-    "lng": 10.066823028981519,
-    "start": "21.12.2026, 13:56:54",
-    "end": "21.12.2026, 17:32:54",
-    "areaName": "Gausdal / Svingvoll / ENS00096",
-    "sourceUrl": "https://www.elvia.no/strombruddskart/",
-    "raw": {
-      "OBJECTID": 32818,
-      "antallkunder": 47,
-      "avbruddstype": "Unplanned",
-      "kommune": "Gausdal",
-      "nettstasjon": "ENS00096",
-      "poststed": "Svingvoll",
-      "strombruddoppdaget": 1797861414000,
-      "utkoblingslutt": 1797874374000,
-      "utkoblingstart": 1797861414000
-    }
-  },
-  {
     "id": "elvia-34671",
     "company": "Elvia",
     "type": "planned",
@@ -43,30 +20,6 @@
       "strombruddoppdaget": 1797858738000,
       "utkoblingslutt": 1797871698000,
       "utkoblingstart": 1797858738000
-    }
-  },
-  {
-    "id": "linja-outage-3619322",
-    "company": "Linja",
-    "type": "outage",
-    "customers": 1,
-    "lat": 62.57777315449635,
-    "lng": 6.113833156434493,
-    "start": "21.12.2026, 13:07:00",
-    "end": null,
-    "areaName": "GISKE / Linja Nord",
-    "sourceUrl": "https://www.linja.no/straumbrot",
-    "raw": {
-      "EVENTID": 3619322,
-      "CUSTOMER_WEB_TEXT": null,
-      "STATE_TXT": "Pågående",
-      "STARTTIME": 1797858420000,
-      "TYPE_TXT": "Utkobling",
-      "FLAG": 129,
-      "MUNICIPAL_TXT": "GISKE",
-      "PURCHAREA_TXT": "Linja Nord",
-      "NUM_NS": 0,
-      "NUM_AB": 1
     }
   },
   {
@@ -185,30 +138,6 @@
       "FLAG": 129,
       "PURCHAREA_TXT": "Linja Sør",
       "MUNICIPAL_TXT": "BREMANGER",
-      "NUM_NS": 0,
-      "NUM_AB": 0
-    }
-  },
-  {
-    "id": "linja-planned-3614065",
-    "company": "Linja",
-    "type": "planned",
-    "customers": 0,
-    "lat": 62.48944314489742,
-    "lng": 6.415980242768571,
-    "start": "21.12.2026, 23:00:00",
-    "end": null,
-    "areaName": "ÅLESUND / Linja Nord",
-    "sourceUrl": "https://www.linja.no/straumbrot",
-    "raw": {
-      "EVENTID": 3614065,
-      "CUSTOMER_WEB_TEXT": "På grunn av arbeid i strømnettet blir det strømstans for kunder i område Alvik tirsdag 22.desember fra kl. 00:00 til 01:00.",
-      "STATE_TXT": "Godkjent",
-      "STARTTIME": 1797894000000,
-      "TYPE_TXT": "Utkobling",
-      "FLAG": 400,
-      "PURCHAREA_TXT": "Linja Nord",
-      "MUNICIPAL_TXT": "ÅLESUND",
       "NUM_NS": 0,
       "NUM_AB": 0
     }
