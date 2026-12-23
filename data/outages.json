@@ -1,5 +1,28 @@
 [
   {
+    "id": "elvia-7936",
+    "company": "Elvia",
+    "type": "planned",
+    "customers": 29,
+    "lat": 59.9144084829987,
+    "lng": 10.724343967023216,
+    "start": "22.12.2026, 23:05:00",
+    "end": "23.12.2026, 05:00:00",
+    "areaName": "Oslo / Oslo / 3319",
+    "sourceUrl": "https://www.elvia.no/strombruddskart/",
+    "raw": {
+      "OBJECTID": 7936,
+      "antallkunder": 29,
+      "avbruddstype": "Planned",
+      "kommune": "Oslo",
+      "nettstasjon": "3319",
+      "poststed": "Oslo",
+      "strombruddoppdaget": null,
+      "utkoblingslutt": 1798002000000,
+      "utkoblingstart": 1797980700000
+    }
+  },
+  {
     "id": "elvia-31657",
     "company": "Elvia",
     "type": "planned",
@@ -20,29 +43,6 @@
       "strombruddoppdaget": 1797938559701,
       "utkoblingslutt": 1797952059000,
       "utkoblingstart": 1797938559701
-    }
-  },
-  {
-    "id": "elvia-34195",
-    "company": "Elvia",
-    "type": "planned",
-    "customers": 52,
-    "lat": 60.68330902796099,
-    "lng": 10.616919353628973,
-    "start": "22.12.2026, 15:42:14",
-    "end": "22.12.2026, 19:18:14",
-    "areaName": "Vestre Toten / Reinsvoll / ENS02222",
-    "sourceUrl": "https://www.elvia.no/strombruddskart/",
-    "raw": {
-      "OBJECTID": 34195,
-      "antallkunder": 52,
-      "avbruddstype": "Unplanned",
-      "kommune": "Vestre Toten",
-      "nettstasjon": "ENS02222",
-      "poststed": "Reinsvoll",
-      "strombruddoppdaget": 1797954134000,
-      "utkoblingslutt": 1797967094000,
-      "utkoblingstart": 1797954134000
     }
   },
   {
