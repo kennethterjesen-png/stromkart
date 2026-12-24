@@ -1,5 +1,28 @@
 [
   {
+    "id": "elvia-10494",
+    "company": "Elvia",
+    "type": "planned",
+    "customers": 14,
+    "lat": 59.91337963325425,
+    "lng": 10.465869026742794,
+    "start": "24.12.2026, 19:09:17",
+    "end": "24.12.2026, 22:45:17",
+    "areaName": "Bærum / Vøyenenga / B1830",
+    "sourceUrl": "https://www.elvia.no/strombruddskart/",
+    "raw": {
+      "OBJECTID": 10494,
+      "antallkunder": 14,
+      "avbruddstype": "Unplanned",
+      "kommune": "Bærum",
+      "nettstasjon": "B1830",
+      "poststed": "Vøyenenga",
+      "strombruddoppdaget": 1798139357000,
+      "utkoblingslutt": 1798152317000,
+      "utkoblingstart": 1798139357000
+    }
+  },
+  {
     "id": "elvia-38891",
     "company": "Elvia",
     "type": "planned",
