@@ -1,13 +1,13 @@
 {
   "ok": true,
-  "updatedAt": "2026-12-25T07:36:47.806Z",
-  "count": 6,
+  "updatedAt": "2026-12-25T15:09:35.845Z",
+  "count": 92,
   "providers": [
     {
       "name": "Elvia",
       "ok": true,
-      "count": 1,
-      "rawCount": 1,
+      "count": 88,
+      "rawCount": 88,
       "filteredOut": 0,
       "warning": false,
       "error": null
@@ -42,8 +42,8 @@
     {
       "name": "Linja",
       "ok": true,
-      "count": 5,
-      "rawCount": 5,
+      "count": 4,
+      "rawCount": 4,
       "filteredOut": 0,
       "warning": false,
       "error": null
