@@ -23,6 +23,30 @@
     }
   },
   {
+    "id": "linja-outage-3620494",
+    "company": "Linja",
+    "type": "outage",
+    "customers": 272,
+    "lat": 61.63717580082074,
+    "lng": 4.8458373912768336,
+    "start": "25.12.2026, 01:42:00",
+    "end": null,
+    "areaName": "KINN / Linja Sør",
+    "sourceUrl": "https://www.linja.no/straumbrot",
+    "raw": {
+      "EVENTID": 3620494,
+      "CUSTOMER_WEB_TEXT": "0238 Det har oppstått en feil i det elektriske nettet som har ført til avbrudd i strømforsyningen.\r\n0316 Vi kommer ikke lenger med feilsøking i kveld, men fortsetter så snart været bedrer seg.\r\n0630 Vi begynner på feilsøking, og oppdaterer så snart vi vet mer.",
+      "STATE_TXT": "Pågående",
+      "STARTTIME": 1798162920000,
+      "TYPE_TXT": "Driftsforstyrrelse",
+      "FLAG": 144,
+      "MUNICIPAL_TXT": "KINN",
+      "PURCHAREA_TXT": "Linja Sør",
+      "NUM_NS": 26,
+      "NUM_AB": 272
+    }
+  },
+  {
     "id": "linja-planned-3616880",
     "company": "Linja",
     "type": "planned",
