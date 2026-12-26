@@ -1,13 +1,13 @@
 {
   "ok": true,
-  "updatedAt": "2026-12-26T00:31:12.358Z",
-  "count": 10,
+  "updatedAt": "2026-12-26T06:35:14.395Z",
+  "count": 5,
   "providers": [
     {
       "name": "Elvia",
       "ok": true,
-      "count": 5,
-      "rawCount": 5,
+      "count": 0,
+      "rawCount": 0,
       "filteredOut": 0,
       "warning": false,
       "error": null
