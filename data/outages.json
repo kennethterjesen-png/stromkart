@@ -1,58 +1,12 @@
 [
   {
-    "id": "elvia-31893",
-    "company": "Elvia",
-    "type": "planned",
-    "customers": 1,
-    "lat": 61.422451718540664,
-    "lng": 12.381651819854294,
-    "start": "25.12.2026, 18:27:00",
-    "end": "25.12.2026, 22:12:00",
-    "areaName": "Trysil / Trysil / ENS08825",
-    "sourceUrl": "https://www.elvia.no/strombruddskart/",
-    "raw": {
-      "OBJECTID": 31893,
-      "antallkunder": 1,
-      "avbruddstype": "Unplanned",
-      "kommune": "Trysil",
-      "nettstasjon": "ENS08825",
-      "poststed": "Trysil",
-      "strombruddoppdaget": 1798223220123,
-      "utkoblingslutt": 1798236720000,
-      "utkoblingstart": 1798223220123
-    }
-  },
-  {
-    "id": "elvia-34621",
-    "company": "Elvia",
-    "type": "planned",
-    "customers": 79,
-    "lat": 61.18021144006837,
-    "lng": 10.607602072832645,
-    "start": "25.12.2026, 14:13:21",
-    "end": "25.12.2026, 17:49:21",
-    "areaName": "Lillehammer / Lillehammer / ENS02818",
-    "sourceUrl": "https://www.elvia.no/strombruddskart/",
-    "raw": {
-      "OBJECTID": 34621,
-      "antallkunder": 79,
-      "avbruddstype": "Unplanned",
-      "kommune": "Lillehammer",
-      "nettstasjon": "ENS02818",
-      "poststed": "Lillehammer",
-      "strombruddoppdaget": 1798208001000,
-      "utkoblingslutt": 1798220961000,
-      "utkoblingstart": 1798208001000
-    }
-  },
-  {
     "id": "elvia-38120",
     "company": "Elvia",
     "type": "planned",
     "customers": 5,
     "lat": 61.58069591150744,
     "lng": 12.360080931257478,
-    "start": "25.12.2026, 18:27:00",
+    "start": "25.12.2026, 00:29:46",
     "end": "25.12.2026, 22:12:00",
     "areaName": "Trysil / Trysil / ENS08321",
     "sourceUrl": "https://www.elvia.no/strombruddskart/",
@@ -63,9 +17,9 @@
       "kommune": "Trysil",
       "nettstasjon": "ENS08321",
       "poststed": "Trysil",
-      "strombruddoppdaget": 1798223220123,
+      "strombruddoppdaget": 1798158586000,
       "utkoblingslutt": 1798236720000,
-      "utkoblingstart": 1798223220123
+      "utkoblingstart": 1798158586000
     }
   },
   {
@@ -75,7 +29,7 @@
     "customers": 4,
     "lat": 61.46665242792391,
     "lng": 12.391900256032876,
-    "start": "25.12.2026, 18:27:00",
+    "start": "25.12.2026, 00:29:46",
     "end": "25.12.2026, 22:12:00",
     "areaName": "Trysil / Trysil / ENS08324",
     "sourceUrl": "https://www.elvia.no/strombruddskart/",
@@ -86,9 +40,9 @@
       "kommune": "Trysil",
       "nettstasjon": "ENS08324",
       "poststed": "Trysil",
-      "strombruddoppdaget": 1798223220123,
+      "strombruddoppdaget": 1798158586000,
       "utkoblingslutt": 1798236720000,
-      "utkoblingstart": 1798223220123
+      "utkoblingstart": 1798158586000
     }
   },
   {
@@ -98,7 +52,7 @@
     "customers": 4,
     "lat": 61.43605180562136,
     "lng": 12.332220863123748,
-    "start": "25.12.2026, 18:27:00",
+    "start": "25.12.2026, 00:29:46",
     "end": "25.12.2026, 22:12:00",
     "areaName": "Trysil / Trysil / ENS10204",
     "sourceUrl": "https://www.elvia.no/strombruddskart/",
@@ -109,9 +63,9 @@
       "kommune": "Trysil",
       "nettstasjon": "ENS10204",
       "poststed": "Trysil",
-      "strombruddoppdaget": 1798223220123,
+      "strombruddoppdaget": 1798158586000,
       "utkoblingslutt": 1798236720000,
-      "utkoblingstart": 1798223220123
+      "utkoblingstart": 1798158586000
     }
   },
   {
@@ -121,7 +75,7 @@
     "customers": 6,
     "lat": 61.5272796334616,
     "lng": 12.365586392959317,
-    "start": "25.12.2026, 18:27:00",
+    "start": "25.12.2026, 00:29:46",
     "end": "25.12.2026, 22:12:00",
     "areaName": "Trysil / Trysil / ENS10205",
     "sourceUrl": "https://www.elvia.no/strombruddskart/",
@@ -132,9 +86,9 @@
       "kommune": "Trysil",
       "nettstasjon": "ENS10205",
       "poststed": "Trysil",
-      "strombruddoppdaget": 1798223220123,
+      "strombruddoppdaget": 1798158586000,
       "utkoblingslutt": 1798236720000,
-      "utkoblingstart": 1798223220123
+      "utkoblingstart": 1798158586000
     }
   },
   {
@@ -144,7 +98,7 @@
     "customers": 4,
     "lat": 61.55427469599162,
     "lng": 12.360728645287136,
-    "start": "25.12.2026, 18:27:00",
+    "start": "25.12.2026, 00:29:46",
     "end": "25.12.2026, 22:12:00",
     "areaName": "Trysil / Trysil / ENS10206",
     "sourceUrl": "https://www.elvia.no/strombruddskart/",
@@ -155,78 +109,9 @@
       "kommune": "Trysil",
       "nettstasjon": "ENS10206",
       "poststed": "Trysil",
-      "strombruddoppdaget": 1798223220123,
+      "strombruddoppdaget": 1798158586000,
       "utkoblingslutt": 1798236720000,
-      "utkoblingstart": 1798223220123
-    }
-  },
-  {
-    "id": "elvia-39859",
-    "company": "Elvia",
-    "type": "planned",
-    "customers": 2,
-    "lat": 61.46920547493491,
-    "lng": 12.290630933892823,
-    "start": "25.12.2026, 18:27:00",
-    "end": "25.12.2026, 22:12:00",
-    "areaName": "Trysil / Trysil / ENS10976",
-    "sourceUrl": "https://www.elvia.no/strombruddskart/",
-    "raw": {
-      "OBJECTID": 39859,
-      "antallkunder": 2,
-      "avbruddstype": "Unplanned",
-      "kommune": "Trysil",
-      "nettstasjon": "ENS10976",
-      "poststed": "Trysil",
-      "strombruddoppdaget": 1798223220123,
-      "utkoblingslutt": 1798236720000,
-      "utkoblingstart": 1798223220123
-    }
-  },
-  {
-    "id": "elvia-39861",
-    "company": "Elvia",
-    "type": "planned",
-    "customers": 10,
-    "lat": 61.483062281627674,
-    "lng": 12.29037016154019,
-    "start": "25.12.2026, 18:27:00",
-    "end": "25.12.2026, 22:12:00",
-    "areaName": "Trysil / Trysil / ENS10978",
-    "sourceUrl": "https://www.elvia.no/strombruddskart/",
-    "raw": {
-      "OBJECTID": 39861,
-      "antallkunder": 10,
-      "avbruddstype": "Unplanned",
-      "kommune": "Trysil",
-      "nettstasjon": "ENS10978",
-      "poststed": "Trysil",
-      "strombruddoppdaget": 1798223220123,
-      "utkoblingslutt": 1798236720000,
-      "utkoblingstart": 1798223220123
-    }
-  },
-  {
-    "id": "elvia-41007",
-    "company": "Elvia",
-    "type": "planned",
-    "customers": 6,
-    "lat": 61.42313353360917,
-    "lng": 12.375905712563686,
-    "start": "25.12.2026, 18:27:00",
-    "end": "25.12.2026, 22:12:00",
-    "areaName": "Trysil / Trysil / ENS12928",
-    "sourceUrl": "https://www.elvia.no/strombruddskart/",
-    "raw": {
-      "OBJECTID": 41007,
-      "antallkunder": 6,
-      "avbruddstype": "Unplanned",
-      "kommune": "Trysil",
-      "nettstasjon": "ENS12928",
-      "poststed": "Trysil",
-      "strombruddoppdaget": 1798223220123,
-      "utkoblingslutt": 1798236720000,
-      "utkoblingstart": 1798223220123
+      "utkoblingstart": 1798158586000
     }
   },
   {
@@ -323,6 +208,23 @@
       "MUNICIPAL_TXT": "BREMANGER",
       "NUM_NS": 0,
       "NUM_AB": 0
+    }
+  },
+  {
+    "id": "lnett-outage-1",
+    "company": "Lnett",
+    "type": "outage",
+    "customers": 1,
+    "lat": 58.94863941791855,
+    "lng": 5.693822810147906,
+    "start": "25.12.2026, 23:01:00",
+    "end": null,
+    "areaName": "Driftsforstyrrelse",
+    "sourceUrl": "https://www.lysenett.no/map/fullscreen-map.html",
+    "raw": {
+      "name": "Berørte kunder: 1",
+      "description": "Driftsforstyrrelse\nStartet: 2026-12-25 23:01\nKabelfeil.",
+      "styleUrl": "#red"
     }
   }
 ]
