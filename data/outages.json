@@ -1,28 +1,5 @@
 [
   {
-    "id": "elvia-11580",
-    "company": "Elvia",
-    "type": "planned",
-    "customers": 8,
-    "lat": 59.87995077703738,
-    "lng": 10.45076266329541,
-    "start": "26.12.2026, 19:37:21",
-    "end": "26.12.2026, 23:13:21",
-    "areaName": "Asker / Slependen / D1508",
-    "sourceUrl": "https://www.elvia.no/strombruddskart/",
-    "raw": {
-      "OBJECTID": 11580,
-      "antallkunder": 8,
-      "avbruddstype": "Unplanned",
-      "kommune": "Asker",
-      "nettstasjon": "D1508",
-      "poststed": "Slependen",
-      "strombruddoppdaget": 1798313841000,
-      "utkoblingslutt": 1798326801000,
-      "utkoblingstart": 1798313841000
-    }
-  },
-  {
     "id": "linja-planned-3616880",
     "company": "Linja",
     "type": "planned",
