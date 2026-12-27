@@ -1,5 +1,28 @@
 [
   {
+    "id": "elvia-31406",
+    "company": "Elvia",
+    "type": "planned",
+    "customers": 2,
+    "lat": 61.18190716245555,
+    "lng": 10.047840823490187,
+    "start": "27.12.2026, 14:32:18",
+    "end": null,
+    "areaName": "Gausdal / Vestre gausdal / ENS03185",
+    "sourceUrl": "https://www.elvia.no/strombruddskart/",
+    "raw": {
+      "OBJECTID": 31406,
+      "antallkunder": 2,
+      "avbruddstype": "Unplanned",
+      "kommune": "Gausdal",
+      "nettstasjon": "ENS03185",
+      "poststed": "Vestre gausdal",
+      "strombruddoppdaget": 1798381938000,
+      "utkoblingslutt": null,
+      "utkoblingstart": 1798381938000
+    }
+  },
+  {
     "id": "linja-planned-3616880",
     "company": "Linja",
     "type": "planned",
