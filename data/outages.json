@@ -1,28 +1,5 @@
 [
   {
-    "id": "elvia-10365",
-    "company": "Elvia",
-    "type": "planned",
-    "customers": 17,
-    "lat": 59.8958642980278,
-    "lng": 10.546635856814195,
-    "start": "27.12.2026, 17:06:40",
-    "end": "27.12.2026, 20:42:40",
-    "areaName": "Bærum / Høvik / B1599",
-    "sourceUrl": "https://www.elvia.no/strombruddskart/",
-    "raw": {
-      "OBJECTID": 10365,
-      "antallkunder": 17,
-      "avbruddstype": "Unplanned",
-      "kommune": "Bærum",
-      "nettstasjon": "B1599",
-      "poststed": "Høvik",
-      "strombruddoppdaget": 1798391200000,
-      "utkoblingslutt": 1798404160000,
-      "utkoblingstart": 1798391200000
-    }
-  },
-  {
     "id": "elvia-32845",
     "company": "Elvia",
     "type": "planned",
