@@ -1,25 +1,48 @@
 [
   {
-    "id": "elvia-31406",
+    "id": "elvia-10365",
     "company": "Elvia",
     "type": "planned",
-    "customers": 2,
-    "lat": 61.18190716245555,
-    "lng": 10.047840823490187,
-    "start": "27.12.2026, 14:32:18",
-    "end": null,
-    "areaName": "Gausdal / Vestre gausdal / ENS03185",
+    "customers": 17,
+    "lat": 59.8958642980278,
+    "lng": 10.546635856814195,
+    "start": "27.12.2026, 17:06:40",
+    "end": "27.12.2026, 20:42:40",
+    "areaName": "Bærum / Høvik / B1599",
     "sourceUrl": "https://www.elvia.no/strombruddskart/",
     "raw": {
-      "OBJECTID": 31406,
-      "antallkunder": 2,
+      "OBJECTID": 10365,
+      "antallkunder": 17,
       "avbruddstype": "Unplanned",
-      "kommune": "Gausdal",
-      "nettstasjon": "ENS03185",
-      "poststed": "Vestre gausdal",
-      "strombruddoppdaget": 1798381938000,
-      "utkoblingslutt": null,
-      "utkoblingstart": 1798381938000
+      "kommune": "Bærum",
+      "nettstasjon": "B1599",
+      "poststed": "Høvik",
+      "strombruddoppdaget": 1798391200000,
+      "utkoblingslutt": 1798404160000,
+      "utkoblingstart": 1798391200000
+    }
+  },
+  {
+    "id": "elvia-32845",
+    "company": "Elvia",
+    "type": "planned",
+    "customers": 48,
+    "lat": 61.153218023672096,
+    "lng": 10.656228906582543,
+    "start": "27.12.2026, 18:22:21",
+    "end": "27.12.2026, 21:58:21",
+    "areaName": "Ringsaker / Sjusjøen / ENS00132",
+    "sourceUrl": "https://www.elvia.no/strombruddskart/",
+    "raw": {
+      "OBJECTID": 32845,
+      "antallkunder": 48,
+      "avbruddstype": "Unplanned",
+      "kommune": "Ringsaker",
+      "nettstasjon": "ENS00132",
+      "poststed": "Sjusjøen",
+      "strombruddoppdaget": 1798395741000,
+      "utkoblingslutt": 1798408701000,
+      "utkoblingstart": 1798395741000
     }
   },
   {
