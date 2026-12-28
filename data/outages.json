@@ -1,48 +1,25 @@
 [
   {
-    "id": "elvia-21380",
+    "id": "elvia-32845",
     "company": "Elvia",
     "type": "planned",
-    "customers": 19,
-    "lat": 59.930724952960794,
-    "lng": 11.146582870520973,
-    "start": "28.12.2026, 07:00:00",
-    "end": "28.12.2026, 14:00:00",
-    "areaName": "Lillestrøm / Fetsund / F1040",
+    "customers": 48,
+    "lat": 61.153218023672096,
+    "lng": 10.656228906582543,
+    "start": "28.12.2026, 18:36:38",
+    "end": "28.12.2026, 22:12:38",
+    "areaName": "Ringsaker / Sjusjøen / ENS00132",
     "sourceUrl": "https://www.elvia.no/strombruddskart/",
     "raw": {
-      "OBJECTID": 21380,
-      "antallkunder": 19,
-      "avbruddstype": "Planned",
-      "kommune": "Lillestrøm",
-      "nettstasjon": "F1040",
-      "poststed": "Fetsund",
-      "strombruddoppdaget": null,
-      "utkoblingslutt": 1798466400000,
-      "utkoblingstart": 1798441200000
-    }
-  },
-  {
-    "id": "elvia-21400",
-    "company": "Elvia",
-    "type": "planned",
-    "customers": 21,
-    "lat": 59.944039237871884,
-    "lng": 11.105943637073821,
-    "start": "28.12.2026, 08:32:00",
-    "end": "28.12.2026, 12:08:00",
-    "areaName": "Lillestrøm / Lillestrøm / F1130",
-    "sourceUrl": "https://www.elvia.no/strombruddskart/",
-    "raw": {
-      "OBJECTID": 21400,
-      "antallkunder": 21,
+      "OBJECTID": 32845,
+      "antallkunder": 48,
       "avbruddstype": "Unplanned",
-      "kommune": "Lillestrøm",
-      "nettstasjon": "F1130",
-      "poststed": "Lillestrøm",
-      "strombruddoppdaget": 1798446720000,
-      "utkoblingslutt": 1798459680000,
-      "utkoblingstart": 1798446720000
+      "kommune": "Ringsaker",
+      "nettstasjon": "ENS00132",
+      "poststed": "Sjusjøen",
+      "strombruddoppdaget": 1798482998000,
+      "utkoblingslutt": 1798495958000,
+      "utkoblingstart": 1798482998000
     }
   },
   {
