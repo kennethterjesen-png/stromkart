@@ -32,6 +32,29 @@
     }
   },
   {
+    "id": "elvia-1022",
+    "company": "Elvia",
+    "type": "planned",
+    "customers": 7,
+    "lat": 59.94234111992818,
+    "lng": 10.936084471882397,
+    "start": "30.12.2026, 06:35:10",
+    "end": "30.12.2026, 10:11:10",
+    "areaName": "Oslo / Oslo / 4614",
+    "sourceUrl": "https://www.elvia.no/strombruddskart/",
+    "raw": {
+      "OBJECTID": 1022,
+      "antallkunder": 7,
+      "avbruddstype": "Unplanned",
+      "kommune": "Oslo",
+      "nettstasjon": "4614",
+      "poststed": "Oslo",
+      "strombruddoppdaget": 1798612510000,
+      "utkoblingslutt": 1798625470000,
+      "utkoblingstart": 1798612510000
+    }
+  },
+  {
     "id": "fagne-4855956",
     "company": "Fagne",
     "type": "outage",
@@ -46,6 +69,25 @@
       "description": "",
       "state": "Pågående",
       "municipal": "KARMØY",
+      "typeTxt": "Driftsforstyrrelse",
+      "issueStateChangeEmail": ""
+    }
+  },
+  {
+    "id": "fagne-4856000",
+    "company": "Fagne",
+    "type": "outage",
+    "customers": 42,
+    "lat": 59.969194649335435,
+    "lng": 6.71031123987207,
+    "start": null,
+    "end": null,
+    "areaName": "ULLENSVANG",
+    "sourceUrl": "https://fagne.no/stromstans-og-feil/stromstans/",
+    "raw": {
+      "description": "Linje på bakken, grunnet vanskelige forhold på stedet må desverre videre reperasjon startes i morgen tidlig i dagslys.",
+      "state": "Pågående",
+      "municipal": "ULLENSVANG",
       "typeTxt": "Driftsforstyrrelse",
       "issueStateChangeEmail": ""
     }
