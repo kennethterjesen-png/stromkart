@@ -1,28 +1,5 @@
 [
   {
-    "id": "elvia-39684",
-    "company": "Elvia",
-    "type": "planned",
-    "customers": 40,
-    "lat": 61.16937292222876,
-    "lng": 10.714028177987212,
-    "start": "31.12.2026, 16:36:46",
-    "end": "31.12.2026, 20:12:46",
-    "areaName": "Ringsaker / Sjusjøen / ENS10738",
-    "sourceUrl": "https://www.elvia.no/strombruddskart/",
-    "raw": {
-      "OBJECTID": 39684,
-      "antallkunder": 40,
-      "avbruddstype": "Unplanned",
-      "kommune": "Ringsaker",
-      "nettstasjon": "ENS10738",
-      "poststed": "Sjusjøen",
-      "strombruddoppdaget": 1798735006000,
-      "utkoblingslutt": 1798747966000,
-      "utkoblingstart": 1798735006000
-    }
-  },
-  {
     "id": "linja-planned-3616880",
     "company": "Linja",
     "type": "planned",
