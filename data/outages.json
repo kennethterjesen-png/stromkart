@@ -1,28 +1,5 @@
 [
   {
-    "id": "elvia-35076",
-    "company": "Elvia",
-    "type": "planned",
-    "customers": 39,
-    "lat": 61.09674573725117,
-    "lng": 10.479592480531556,
-    "start": "1.1.2027, 17:24:24",
-    "end": "1.1.2027, 21:00:24",
-    "areaName": "Lillehammer / Lillehammer / ENS03472",
-    "sourceUrl": "https://www.elvia.no/strombruddskart/",
-    "raw": {
-      "OBJECTID": 35076,
-      "antallkunder": 39,
-      "avbruddstype": "Unplanned",
-      "kommune": "Lillehammer",
-      "nettstasjon": "ENS03472",
-      "poststed": "Lillehammer",
-      "strombruddoppdaget": 1798824264000,
-      "utkoblingslutt": 1798837224000,
-      "utkoblingstart": 1798824264000
-    }
-  },
-  {
     "id": "linja-planned-3616880",
     "company": "Linja",
     "type": "planned",
